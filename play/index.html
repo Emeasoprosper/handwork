@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>HANDWORK: Naija 2060</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+
+
+<link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../icons/192.png"><link rel="apple-touch-icon" href="../icons/180.png">
+<meta name="theme-color" content="#07061a"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="HANDWORK"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css"></head>
+<body data-mode="title"><div id="app">
+<canvas id="world" tabindex="-1" aria-label="Game world"></canvas>
+<div id="load"><b>HANDWORK</b><i><u></u></i><span></span></div>
+<div id="bubs" aria-live="polite"></div><div id="tags"></div>
+<main id="title" hidden>
+ <div class="tbar"><button id="tsnd" aria-label="Sound"></button><button id="land" hidden></button></div>
+ <div id="t0" class="tcard"><h1 aria-label="HANDWORK"><span>HAND</span><span>WORK</span></h1><p class="tag">NAIJA 2060</p>
+  <button id="cont" class="cont" hidden></button><button id="tnew" class="go">New life</button><button id="tcode" class="tcode">I have a game code</button></div>
+ <form id="born" autocomplete="off" hidden>
+  <input id="pname" maxlength="24" placeholder="Your name" aria-label="Your name">
+  <div class="agep"><button type="button" id="ageL" aria-label="Younger">−</button><label>Age<input id="page" type="number" inputmode="numeric" min="8" max="95" value="22" aria-label="Age"></label><button type="button" id="ageM" aria-label="Older">+</button></div>
+  <div class="sexp" role="radiogroup" aria-label="Man or woman"><label><input type="radio" name="sex" value="m" id="sm" checked><span>Man</span></label><label><input type="radio" name="sex" value="f" id="sf"><span>Woman</span></label><button type="button" id="tlook">Change look</button></div>
+  <p id="terr" role="alert"></p>
+  <button class="go">Enter Naija</button>
+ </form>
+</main>
+<div id="hud" hidden>
+ <section class="tl">
+  <div class="needs" role="group" aria-label="Your body"></div>
+  <div class="pills"><button id="money" role="button" tabindex="0" aria-label="Money. Tap to see what you are worth"></button><span id="clock"></span><span id="where"></span></div>
+  <div class="flags"><span id="sick" class="flag" hidden>Sick</span><span id="wanted" class="flag" hidden>Police want you</span><span id="inj" class="flag" hidden></span><span id="duty" class="flag ok" hidden></span></div>
+ </section>
+ <button id="mission" class="mission"></button>
+ <section class="tr"><nav class="menu"><button id="bphone" aria-label="Phone"></button><button id="bbag" aria-label="Bag"></button><button id="bmap" aria-label="Map"></button><button id="bmoves" aria-label="Body moves"></button><button id="bnet" aria-label="Play with real people"></button></nav><div class="mm"><canvas id="mini" width="150" height="150" role="button" aria-label="Places in town"></canvas><div id="guide" hidden></div></div></section>
+ <section id="trip" hidden><div><b id="kms"></b><b id="spd"></b></div><i><u id="tfill"></u></i><span id="eta"></span><button id="nap">Sleep on the way</button></section>
+ <div id="acts"><button id="act2" hidden></button><button id="act" hidden><i id="acti"></i><span id="actt"></span><kbd>E</kbd></button></div>
+ <div id="stick" aria-hidden="true"><i id="knob"></i></div>
+ <div class="pads2"><button id="bfight" aria-label="Punch"></button><button id="bkick" aria-label="Kick"></button><button id="bblock" aria-label="Block"></button><button id="bskill" aria-label="Fighting skill"></button><button id="bsneak" aria-label="Sneak"></button><button id="bjump" aria-label="Jump"></button><button id="bup">Up</button><button id="bdown">Down</button><button id="bbrake">Brake</button></div>
+ <div id="pwbar" hidden role="group" aria-label="My abilities"></div><div id="pwpad" role="group" aria-label="Moves"></div><div id="pwdrill" hidden></div>
+ <div id="breath" hidden><b>Hold your breath</b><i><u></u></i><button id="helpme"></button></div>
+ <div id="carbar" hidden><b id="cspd"></b><span id="cfuel"></span><i><u id="cfill"></u></i></div>
+ <div id="cross" hidden></div><div id="ammo" hidden></div>
+ <section id="build" hidden><p id="mats"></p><div id="pieces"></div><div class="bt"><button id="place" class="y">Place</button><button id="rot">Turn</button><button id="lup">Floor up</button><button id="ldn">Floor down</button><button id="crn">Crane: off</button><button id="pull" class="r">Pull down</button><button id="bdone">Done</button></div></section>
+ <section id="craneui" hidden><div class="cx"><button data-c="left">Left</button><button data-c="right">Right</button><button data-c="out">Out</button><button data-c="in">In</button><button data-c="up">Up</button><button data-c="down">Down</button></div><p id="crt"></p><div class="cy"><button id="cauto" class="y">Let it move by itself</button><button id="cquit">Stop work</button></div></section>
+</div>
+<div id="names"></div><div id="chips" role="group" aria-label="What will you do" hidden></div><div id="lesson" hidden><b></b><span></span><div class="lt" hidden><u></u><i></i></div><em></em><button id="lquit">Leave</button></div><button id="lpull" hidden>PULL</button><button id="bkit" hidden>Battle skills</button><div id="bpad"></div>
+<div id="stall" hidden></div>
+<div id="viewf"><div class="vf"></div><button id="camx">Close</button><button id="shut" aria-label="Take picture"></button><button id="flip">Flip</button></div><div id="sleepui" hidden><b></b><span></span><button id="wakeb">Wake up</button></div><div id="washui" hidden><b></b><i class="gt"><u></u></i><div><button id="washb"></button><button id="washx">Stop</button></div></div><div id="gymui" hidden><b></b><span></span><i class="gm"><u id="gzone"></u><s id="gmark"></s></i><i class="gt"><u></u></i><div><button id="repb">Push!</button><button id="repx">Stop</button></div></div><div id="ringer" role="alertdialog" aria-label="Incoming call" hidden></div><div id="flashw"></div><div id="hurt"></div><div id="wetv"></div><div id="hint" hidden><i></i><b></b></div><div id="toasts" role="status" aria-live="polite"></div><div id="panel" hidden></div><div id="fade"></div>
+</div>
+<script>addEventListener('error',e=>{if(/import|module|three/i.test(e.message||''))document.querySelector('#load span').textContent='The game could not load. Check your network and open it again.'})</script>
+<script>globalThis.HWOFF=1;if('serviceWorker'in navigator&&location.protocol==='https:'&&!/handwork\.local$/.test(location.hostname)||location.hostname==='localhost')navigator.serviceWorker?.register('../sw.js').then(()=>navigator.serviceWorker.ready).then(r=>setTimeout(()=>r.active?.postMessage({t:'all',s:matchMedia('(pointer:coarse)').matches}),20000)).catch(()=>{});try{navigator.storage?.persist?.()}catch{}</script>
+<script type="module" src="app.js"></script>
+</body></html>
