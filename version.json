@@ -1,10 +1,14 @@
 {
- "v": "1.4",
- "code": 5,
+ "v": "1.5",
+ "code": 6,
  "date": "1 January 2027",
  "news": [
-  "The game now tells you when a new update is out",
-  "On Android the notice also enters your phone notifications",
-  "See what is new after every update"
+  "New name: SABI CITY 2060, with a new cover and new loading pictures",
+  "Food orders: follow the rider on a map. He calls, and money comes back if it fails",
+  "Driving: buttons, steering wheel, circle or turning the phone, with a speed meter and boosters",
+  "Fast jump, fast punch. Hold punch to keep punching. Jump over beds and tables",
+  "Invite friends and earn rewards. Edit contacts: Dad, Mum, lil bro",
+  "Host a party, give people money and share food",
+  "More people in town, talk to everybody, and every hospital bed lets you lie down"
  ]
 }

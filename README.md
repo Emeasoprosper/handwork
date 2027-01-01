@@ -1,4 +1,4 @@
-# HANDWORK: Naija 2060
+# SABI CITY 2060
 
 A 3D life simulation game set in Nigeria in 2060, when AI does almost every job.
 

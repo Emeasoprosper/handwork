@@ -43,5 +43,15 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/download/HANDWORK-Naija-2060.apk",
+      "destination": "/download/SABI-CITY-2060.apk"
+    },
+    {
+      "source": "/download/HANDWORK-guide.pdf",
+      "destination": "/download/SABI-CITY-guide.pdf"
+    }
   ]
 }
