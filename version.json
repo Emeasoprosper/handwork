@@ -1,11 +1,10 @@
 {
- "v": "1.8.4",
- "code": 13,
+ "v": "1.9",
+ "code": 14,
  "date": "1 January 2027",
  "news": [
-  "New moving cover when the game is opening",
-  "Two new songs: on the first screen, at your party and in the Music app",
-  "Quick sign in with Google",
-  "The big red guard robot now walks forward"
+  "Log in with Google one time, then play without network. Your life goes online when network returns",
+  "If you played the same life on two phones, you choose which one continues",
+  "A warning before a new life replaces the old one"
  ]
 }
