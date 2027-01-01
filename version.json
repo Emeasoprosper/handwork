@@ -1,10 +1,11 @@
 {
- "v": "1.8",
- "code": 9,
+ "v": "1.8.1",
+ "code": 10,
  "date": "1 January 2027",
  "news": [
   "New moving cover when the game is opening",
   "Two new songs: on the first screen, at your party and in the Music app",
-  "Quick sign in with Google"
+  "Quick sign in with Google",
+  "The big red guard robot now walks forward"
  ]
 }
